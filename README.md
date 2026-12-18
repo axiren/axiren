@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Acciaw 👋</h1>
+<h1 align="center">Hi there, I'm Axiren 👋</h1>
 
 *   🔭 I'm currently working on **OpenMAD** (a complete rebuild of Madlions' web-based software for the MAD 68HE done through reverse engineering) and planning **Corrvélys** (a local AI auditing business).
 *   📫 How to reach me: Discord (@acciaw)
