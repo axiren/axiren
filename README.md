@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Axiren 👋</h1>
 
 *   🔭 I'm currently working on **OpenMAD** (a complete rebuild of Madlions' web-based software for the MAD 68HE done through reverse engineering) and planning **Corrvélys** (a local AI auditing business).
-*   📫 How to reach me: Discord (@acciaw)
+*   📫 How to reach me: Discord (@itsaxiren)
 
 <h2 align="center">Languages and Tools :man_technologist:</h2>
 <p align="center">Tools that I use on a daily basis, or that I've used or worked (either much or a bit) with on the past</p>
